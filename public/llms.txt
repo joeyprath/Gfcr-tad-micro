@@ -22,5 +22,6 @@
 - Interactive Surface Compatibility Checker: https://caltenproducts.com/surface-checker
 - Local Masonry & Stucco Supply House Finder (250 U.S. Metros): https://caltenproducts.com/supply-finder
 - Local Sourcing Guides: White Portland Cement, 40-50 Grit Silica Sand, Type S Hydrated Lime, AR Glass Fiber (/where-to-buy/*)
-- Substrate Engineering Playbooks: Ceramic Tile, Travertine Shower, Laminate Countertops, Kerdi-Board, Greenboard Drywall, Concrete Slab (/over/*)
-- Troubleshooting & Competitor Alternatives: https://caltenproducts.com/guides/why-microcement-cracks-over-tile, /guides/fix-pinholes-in-gfrc-face-coat, /guides/2k-sealer-turning-white-in-shower, /guides/topciment-trinic-buddy-rhodes-alternatives
+- Substrate Engineering Playbooks: Ceramic Tile, Travertine Shower, Laminate Countertops, Kerdi-Board, GoBoard, Greenboard Drywall, Concrete Slab, Exterior Pool Decks (/over/*)
+- Brand & Format Comparisons: https://caltenproducts.com/compare/semco-xbond-vs-surecrete-vs-calten, /compare/premixed-microcement-vs-concentrate, /compare/california-quartz-countertop-ban-alternatives, /compare/microcement-vs-tadelakt-vs-tile
+- Troubleshooting & Pricing Guides: https://caltenproducts.com/guides/microcement-cost-per-square-foot-usa, /guides/stop-color-streaking-shooting-stars-microcement, /guides/why-microcement-cracks-over-tile, /guides/fix-pinholes-in-gfrc-face-coat, /guides/2k-sealer-turning-white-in-shower, /guides/topciment-trinic-buddy-rhodes-alternatives

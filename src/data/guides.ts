@@ -185,4 +185,86 @@ export const TROUBLESHOOTING_GUIDES: TroubleshootingGuide[] = [
     ctaLabel: "Order the $59 Sample Box (Credited)",
     ctaHref: "/order?sku=sample-box",
   },
+  {
+    slug: "microcement-cost-per-square-foot-usa",
+    kicker: "Pricing · 2026 USA Breakdown",
+    title: "Microcement Cost Per Square Foot in the USA (2026 DIY vs. Pro Guide)",
+    summary:
+      "Real 2026 U.S. material and installed labor costs for microcement walk-in showers, bathroom floors, and kitchen countertops—comparing concentrate kits, pre-mixed European buckets, and porcelain tile.",
+    tldr: "In the USA in 2026, DIY microcement materials cost $3.80–$5.30/sq ft using a U.S. polymer concentrate kit (like CALTEN + ~$25 local sand/lime/Portland), compared to $12–$22/sq ft for imported ready-mix European buckets. Professionally installed microcement averages $28–$55/sq ft (versus $35–$65/sq ft for tile plus demolition).",
+    sections: [
+      {
+        heading: "1. Real project totals: Vanity, Walk-In Shower & Full Wet Room",
+        body: "Material pricing varies wildly depending on whether you pay freight on heavy sand buckets or source dry aggregate locally. Here is what complete materials actually cost across three common U.S. projects:",
+        bullets: [
+          "50 sq ft Kitchen Countertop or Double Vanity: $245 CALTEN Kit + ~$18 local silica sand & white Portland = ~$263 total ($5.26/sq ft) vs. $750–$1,100 imported ready-mix or $3,500–$6,000 new stone slabs.",
+          "135 sq ft Walk-In Shower (3 Walls + Curb): $545 CALTEN Wet Room Kit + ~$25 local sand, Type S lime & white Portland = ~$570 total ($4.22/sq ft) vs. $2,100–$2,800 imported European buckets.",
+          "260 sq ft Full Primary Wet Room (Walls + Floor): 2× CALTEN Wet Room Kits ($1,090 retail / $817.50 Trade) + ~$50 local aggregate = ~$1,140 total ($4.38/sq ft DIY; ~$3.34/sq ft Trade).",
+        ],
+      },
+      {
+        heading: "2. What professional installers charge in U.S. metros",
+        body: "Tile setters, plasterers, and design-build crews typically bill $35 to $55 per square foot installed for residential showers and countertops (higher in NYC, SF, and LA). Even at $45/sq ft installed, going over existing sound tile saves $1,500–$3,500 in jackhammer demolition, dumpster rental, and plumbing re-roughing.",
+      },
+      {
+        heading: "3. Hidden costs to budget honestly",
+        body: "Never forget substrate prep and waterproofing in your budget. If your shower is down to studs, budget $250–$450 for cement/foam backer board plus an ANSI A118.10 waterproof membrane (Kerdi, GoBoard, Hydro Ban, or RedGard), ~$45 for a flexible rounded stainless trowel, and ~$35 for sandpaper, rollers, and a NIOSH N95/P100 mask.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is microcement cheaper than porcelain tile in a shower?",
+        answer:
+          "Yes—especially when renovating over existing sound tile. Complete CALTEN concentrate materials run ~$3.80–$4.50/sq ft compared to $12–$24/sq ft for quality large-format porcelain tile, thinset, grout, and Schluter trim profiles, while eliminating tear-out demolition labor.",
+      },
+      {
+        question: "Why do some European microcement quotes hit $20+ per sq ft just for materials?",
+        answer:
+          "Imported brands ship 100–160 lbs of common sand and cement per bathroom across the ocean in plastic pails via LTL pallet freight, then layer distributor markups on top. Buying standard ASTM sand, lime, and white Portland two miles from your jobsite cuts 65%–75% off material cost.",
+      },
+    ],
+    ctaLabel: "Run Your Exact Square Footage in the Calculator",
+    ctaHref: "/calculator",
+  },
+  {
+    slug: "stop-color-streaking-shooting-stars-microcement",
+    kicker: "Troubleshooting · Pigment & Mixing",
+    title: "How to Stop Color Streaking ('Shooting Stars') in Microcement & GFRC",
+    summary:
+      "Why dry iron-oxide pigments leave dark streaks ('shooting stars') across microcement walls and concrete countertops—and the 60-second dispersion fix that guarantees even tone.",
+    tldr: "Color streaks ('shooting stars') happen when clumps of dry iron-oxide pigment aren't broken up before troweling—so the stainless steel trowel smears raw pigment streaks across the wall. Always dry-whisk pre-weighed pigment into your dry powder for 60 seconds (or pre-disperse pigment in your mix water first) and never add raw pigment to wet mortar.",
+    sections: [
+      {
+        heading: "1. What causes 'shooting stars' in powder-mixed microcement?",
+        body: "Synthetic iron and chromium oxides are ultra-fine electrostatic powders that naturally cling into microscopic BBs inside shipping bags. When applicators dump a color pack straight into a wet bucket (a common complaint with bulk powder micro-toppings), the paddle never shears those micro-clumps—until your steel trowel crushes them into dark comet streaks across Finish Pass 2.",
+      },
+      {
+        heading: "2. The two foolproof dispersion methods",
+        body: "Eliminate pigment streaking permanently by choosing one of these two shop rules before your trowel ever touches the wall:",
+        bullets: [
+          "Method A (Dry-Whisk Pre-Blend): Empty your batch-weighed CALTEN pigment/concentrate pouch into your dry sand/lime/Portland and whisk thoroughly with a dry paddle for 60 full seconds BEFORE adding a drop of water.",
+          "Method B (Water-First Slurry): For liquid or loose mineral oxides, spin the pigment into your measured cool mix water at 450 RPM for 45 seconds first, then slowly sift dry powder into the tinted water.",
+          "Always let the mixed bucket slake 5 minutes, then remix 30 seconds—this dissolves any remaining dry pockets.",
+        ],
+      },
+      {
+        heading: "3. Watch out for dark steel burnish marks on light shades",
+        body: "Sometimes streaks aren't pigment clumps—they are metal transfer from a stiff carbon-steel drywall knife scraping quartz sand on Chalk or Raw Clay. Always use a flexible, rounded-corner stainless steel finishing trowel (0.5 mm blade) on finish coats.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can you fix color streaks after the finish coat has dried?",
+        answer:
+          "Yes, as long as you haven't rolled the 2K polyurethane sealer yet. Lightly sand the streaked zone with 150-grit, vacuum dust clean, and apply one ultra-thin (0.3 mm) properly dispersed Finish coat across the full wall plane from corner to corner.",
+      },
+      {
+        question: "Why does CALTEN pre-weigh pigment per 10 lb batch?",
+        answer:
+          "Eyeballing pigment scoops between buckets guarantees color shifts from wall to wall. Every CALTEN kit ships batch-weighed mineral oxide pouches matched to exact 10 lb dry local bases so Batch 1 matches Batch 6.",
+      },
+    ],
+    ctaLabel: "Read the Full Bilingual Mixing SOP",
+    ctaHref: "/specs",
+  },
 ];

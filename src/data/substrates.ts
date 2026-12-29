@@ -406,4 +406,124 @@ export const SUBSTRATE_PLAYBOOKS: SubstratePlaybook[] = [
       },
     ],
   },
+  {
+    slug: "goboard",
+    name: "Johns Manville GoBoard® Waterproof Backer",
+    shortTitle: "Microcement Over GoBoard Shower Walls",
+    verdict: "APPROVED",
+    verdictSummary:
+      "Fully approved code-compliant shower wall substrate once all seams, inside corners, and washer fasteners are sealed with GoBoard® Sealant per ANSI A118.10. Requires feathering cured sealant beads flat and embedding full 160 gsm alkali-resistant fiberglass mesh to distribute point-load impact over the polyiso foam core.",
+    recommendedSystem: "wet-room",
+    recommendedSystemLabel: "System 01 — Wet Room & Shower Concentrate",
+    bondMechanism: "Fiberglass-mat facer + CALTEN 01 / PRIME + 160 gsm AR Mesh",
+    waterproofingMandate:
+      "Seal 100% of board joints, corners, fastener heads, and pipe penetrations with polyurethane GoBoard® Sealant (or ANSI A118.10 waterproof tape) and cure per manufacturer instructions prior to 01 / PRIME.",
+    meshRequirement: "Mandatory 160 gsm Structural AR Mesh across all walls & niches",
+    nominalBuildMm: "2.0 – 2.3 mm",
+    prepSequence: [
+      {
+        stepCode: "01 / FRAMING & FASTENERS",
+        title: "Confirm 16 in O.C. Framing & Recessed Washer Screws",
+        detail:
+          "Verify 1/2 in GoBoard is fastened flat with zero proud screw heads or wall flex. Complete all polyurethane seam and corner sealing and allow sealant to skin/cure fully (minimum 24 hrs).",
+      },
+      {
+        stepCode: "02 / FEATHER SEAMS",
+        title: "Knock Down Sealant Ridges & Skim-Feather Flat",
+        detail:
+          "Cured GoBoard sealant creates a slight crowned bead along every 4-foot seam. Lightly abrade glossy sealant skins, roll 01 / PRIME, and feather seams 8–10 in wide with Base Coat mix so raking shower light shows zero vertical lines.",
+      },
+      {
+        stepCode: "03 / PRIME",
+        title: "Roll Undiluted CALTEN 01 / PRIME Over Entire GoBoard Surface",
+        detail:
+          "Roll one uniform coat of Quartz Contact Primer across fiberglass-mat facer and cured sealant bands to unify suction and provide sharp mechanical bite; dry 60–90 minutes.",
+      },
+      {
+        stepCode: "04 / MESH LAMINATION",
+        title: "Embed Continuous 160 gsm AR Mesh in Flexible Base Coat",
+        detail:
+          "Trowel Base Pass 1 (~0.6 mm) and press 160 gsm fiberglass mesh dead-flat across all walls, niches, and benches. Dry 3–4 hrs, sand 80-grit, and apply tight Base Pass 2 (~0.6 mm).",
+      },
+      {
+        stepCode: "05 / FINISH & 2K SEAL",
+        title: "Apply Two Pigmented Finish Passes & Two Coats 2K Matte PU",
+        detail:
+          "Trowel two tight 0.35 mm Finish coats, cure dry (<4% moisture), and micro-roll two thin coats of Waterborne 2K Matte Aliphatic Polyurethane (72-hour cure before hot shower use).",
+      },
+    ],
+    failureRisks: [
+      {
+        risk: "Skipping 160 gsm mesh over lightweight polyiso foam backer",
+        consequence:
+          "Impact from a dropped shower bottle or elbow dents the rigid foam core beneath a thin un-reinforced plaster skin.",
+        prevention:
+          "Always laminate full 160 gsm alkali-resistant fiberglass mesh into Base Pass 1 across 100% of GoBoard surfaces.",
+      },
+      {
+        risk: "Troweling over thick unfeathered polyurethane sealant beads",
+        consequence:
+          "Smooth flexible sealant rejects thin plaster or shows raised seam humps under overhead downlights.",
+        prevention:
+          "Tool sealant flat while wet, scuff lightly once cured, prime with 01 / PRIME, and feather wide with Base Pass 1.",
+      },
+    ],
+  },
+  {
+    slug: "pool-deck",
+    name: "Exterior Concrete Pool Decks & Patios",
+    shortTitle: "Microcement Over Concrete Pool Decks & Patios",
+    verdict: "CONDITIONAL",
+    verdictSummary:
+      "Approved over structurally sound, well-drained exterior concrete slabs ONLY when paired with System 02 Hard-Shell Microcement, positive water drainage slope (≥1/4 in per ft), honored expansion joints, and UV-stable 2K aliphatic polyurethane topcoat with fine aluminum-oxide anti-slip grit.",
+    recommendedSystem: "countertop",
+    recommendedSystemLabel: "System 02 — Hard-Shell Microcement + Anti-Slip 2K Aliphatic PU",
+    bondMechanism: "CSP 2–3 diamond grind / pressure wash + 01 / PRIME + 160 gsm Mesh",
+    waterproofingMandate:
+      "Verify positive surface drainage away from pool coping with zero birdbath ponding; never bridge active expansion joints or cantilevered coping joints.",
+    meshRequirement: "Mandatory 160 gsm AR Mesh (cut cleanly at every control/expansion joint)",
+    nominalBuildMm: "2.2 – 2.6 mm exterior deck build",
+    prepSequence: [
+      {
+        stepCode: "01 / DRAINAGE & PROFILE",
+        title: "Pressure Wash, Strip Acrylic Sealers & Diamond-Grind CSP 2–3",
+        detail:
+          "Strip any peeling Kool Deck® or acrylic patio paint completely. Diamond-grind concrete to clean open pores (CSP 2–3) and verify water absorbs evenly across the deck.",
+      },
+      {
+        stepCode: "02 / JOINTS & SLOPE",
+        title: "Repair Spalls & Mask Active Deck Expansion Joints",
+        detail:
+          "Fill localized spalls with polymer-modified patching mortar. Mark every saw-cut control joint and coping mastic joint—never trowel continuously across moving joints.",
+      },
+      {
+        stepCode: "03 / PRIME & BASE",
+        title: "Apply 01 / PRIME & Mesh-Reinforced System 02 Base (Shade Conditions)",
+        detail:
+          "Work in early morning shade (deck surface temp <85°F) so polymer mix never flash-dries. Roll 01 / PRIME, embed 160 gsm mesh in System 02 Base Pass 1, and apply tight Base Pass 2.",
+      },
+      {
+        stepCode: "04 / FINISH & NON-SLIP 2K SEAL",
+        title: "Trowel Textured Finish & Roll UV-Stable 2K Aliphatic PU + Slip Grit",
+        detail:
+          "Apply two thin System 02 Finish passes (light matte texture for barefoot traction). Seal with two coats of zero-yellowing 2K aliphatic polyurethane, broadcasting fine 120-grit aluminum oxide anti-slip additive into Coat 2 for wet barefoot grip.",
+      },
+    ],
+    failureRisks: [
+      {
+        risk: "Applying over hot sun-baked concrete (>90°F slab temperature)",
+        consequence:
+          "Flash-drying kills polymer coalescence and causes powdery surface dusting and delamination.",
+        prevention:
+          "Trowel early morning or under pop-up shade canopies when slab temperature sits between 55°F and 80°F.",
+      },
+      {
+        risk: "Smooth burnished finish around wet pool coping without slip additive",
+        consequence:
+          "Bare wet feet slip on dead-smooth sealed mineral surfaces.",
+        prevention:
+          "Keep exterior finish slightly textured and stir fine anti-slip polymer/aluminum-oxide grit into the final 2K aliphatic topcoat.",
+      },
+    ],
+  },
 ];
