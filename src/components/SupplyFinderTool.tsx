@@ -50,6 +50,25 @@ export function SupplyFinderTool({
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [copiedList, setCopiedList] = useState<boolean>(false);
   const [copiedScript, setCopiedScript] = useState<boolean>(false);
+  const [votedYards, setVotedYards] = useState<
+    Record<string, "diy_yes" | "account_only">
+  >({});
+
+  async function handleYardVote(
+    yardId: string,
+    vote: "diy_yes" | "account_only"
+  ) {
+    setVotedYards((prev) => ({ ...prev, [yardId]: vote }));
+    try {
+      await fetch("/api/yard-vote", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ yardId, vote }),
+      });
+    } catch {
+      // keep optimistic confirmation
+    }
+  }
 
   const parsedSqFt = Number.parseInt(sqFtInput, 10);
   const safeSqFt = Number.isNaN(parsedSqFt) ? 100 : parsedSqFt;
@@ -313,6 +332,40 @@ export function SupplyFinderTool({
                       </a>
                     </div>
                   </dl>
+
+                  {isProYard && (
+                    <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-hairline/70 pt-2.5 text-[11px] text-muted">
+                      <span>Sells single bags to DIYers by card?</span>
+                      {votedYards[yard.id] ? (
+                        <span className="text-olive">
+                          Thanks — logged (
+                          {votedYards[yard.id] === "diy_yes"
+                            ? "DIY-friendly"
+                            : "Account only"}
+                          )
+                        </span>
+                      ) : (
+                        <div className="flex items-center gap-1.5">
+                          <button
+                            type="button"
+                            onClick={() => handleYardVote(yard.id, "diy_yes")}
+                            className="rounded-full border border-hairline px-2.5 py-0.5 text-[11px] text-ink transition-colors hover:border-olive hover:text-olive"
+                          >
+                            Yes
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() =>
+                              handleYardVote(yard.id, "account_only")
+                            }
+                            className="rounded-full border border-hairline px-2.5 py-0.5 text-[11px] text-muted transition-colors hover:border-ink hover:text-ink"
+                          >
+                            Account only
+                          </button>
+                        </div>
+                      )}
+                    </div>
+                  )}
                 </article>
               );
             })}

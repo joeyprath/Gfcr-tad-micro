@@ -20,7 +20,8 @@ const COLUMNS = [
       { label: "Tadelakt, GFRC & microcement", href: "/learn" },
       { label: "Field training", href: "/training" },
       { label: "California quartz ban", href: "/compare/california-quartz-countertop-ban-alternatives" },
-      { label: "Microcement vs. tile", href: "/compare/microcement-vs-tadelakt-vs-tile" },
+      { label: "Troubleshooting guides", href: "/guides/why-microcement-cracks-over-tile" },
+      { label: "Where to buy white Portland", href: "/where-to-buy/white-portland-cement" },
     ],
   },
   {
@@ -28,6 +29,7 @@ const COLUMNS = [
     links: [
       { label: "Coverage calculator", href: "/calculator" },
       { label: "GFRC mix calculator", href: "/gfrc-calculator" },
+      { label: "Surface compatibility checker", href: "/surface-checker" },
       { label: "Local supply finder", href: "/supply-finder" },
       { label: "Specs & mixing SOP", href: "/specs" },
       { label: "Safety data sheets", href: "/sds" },

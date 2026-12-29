@@ -5,9 +5,54 @@ import type { ProjectApplication } from "../src/config/products";
 
 interface Env {
   ASSETS: { fetch: (req: Request) => Promise<Response> };
+  YARD_VOTES?: {
+    get: (key: string) => Promise<string | null>;
+    put: (key: string, value: string) => Promise<void>;
+  };
   GOOGLE_PLACES_API_KEY?: string;
   TRADE_WEBHOOK_URL?: string;
   RESEND_API_KEY?: string;
+}
+
+const memVotes = new Map<string, { diyYes: number; accountOnly: number }>();
+
+async function handleYardVote(request: Request, env: Env): Promise<Response> {
+  if (request.method !== "POST") {
+    return Response.json({ error: "Method not allowed" }, { status: 405 });
+  }
+  try {
+    const body = (await request.json()) as {
+      yardId?: string;
+      vote?: "diy_yes" | "account_only";
+    };
+    if (!body.yardId || !body.vote) {
+      return Response.json({ error: "Missing yardId or vote" }, { status: 400 });
+    }
+
+    let counts = memVotes.get(body.yardId) ?? { diyYes: 0, accountOnly: 0 };
+    if (env.YARD_VOTES) {
+      const stored = await env.YARD_VOTES.get(`vote:${body.yardId}`);
+      if (stored) {
+        try {
+          counts = JSON.parse(stored) as { diyYes: number; accountOnly: number };
+        } catch {
+          // ignore parse error
+        }
+      }
+    }
+
+    if (body.vote === "diy_yes") counts.diyYes += 1;
+    else counts.accountOnly += 1;
+
+    memVotes.set(body.yardId, counts);
+    if (env.YARD_VOTES) {
+      await env.YARD_VOTES.put(`vote:${body.yardId}`, JSON.stringify(counts));
+    }
+
+    return Response.json({ ok: true, yardId: body.yardId, ...counts });
+  } catch {
+    return Response.json({ error: "Invalid payload" }, { status: 400 });
+  }
 }
 
 const THIRTY_DAYS_SECONDS = 30 * 24 * 60 * 60;
@@ -202,6 +247,9 @@ export default {
     }
     if (url.pathname === "/api/trade") {
       return handleTrade(request, env);
+    }
+    if (url.pathname === "/api/yard-vote") {
+      return handleYardVote(request, env);
     }
 
     return env.ASSETS.fetch(request);

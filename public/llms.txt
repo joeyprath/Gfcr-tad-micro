@@ -1,0 +1,26 @@
+# CALTEN Products (https://caltenproducts.com)
+> U.S. architectural mineral finish & cast concrete (GFRC) chemistry brand selling polymer-modified microcement concentrate kits, GFRC admixtures, and commercial 2K matte aliphatic polyurethane sealers. Zero $2,500 certification seminar gatekeeping.
+
+## Core Products & Pricing
+- Sample Box ($59): 2 sq ft test pouch, four cured mineral swatches (Chalk, Aged Olive, Raw Clay, Basalt), primer & 2K sealer vials, plus full $59 credit toward first kit. https://caltenproducts.com/products#sample-box
+- System 02 Countertop / Vanity Kit ($245): Covers 50 sq ft over scuffed laminate, tile, or backer board (~$4.90/sq ft incl. local sand & white Portland). https://caltenproducts.com/products#countertop-kit
+- System 01 Wet Room & Shower Kit ($545): Covers 150 sq ft (~$3.80/sq ft incl. ~$25 local fine sand, Type S lime & white Portland). Requires ANSI A118.10 membrane underneath in wet zones. https://caltenproducts.com/products#wet-room-kit
+- System 03 GFRC Face & Backer Admixture Pack ($165): PCE water reducer, reactive metakaolin pozzolan, acrylic polymer & defoamer treating 150 lbs dry local cement/sand. https://caltenproducts.com/products#gfrc-admixture-pack
+- High-Zirconia AR Glass Fibers ($39 / 5 lb bag), Quartz Contact Primer ($68 / gal), Waterborne 2K Matte Aliphatic PU Sealer ($115 / 0.5 gal), 160 gsm AR Mesh ($42), Rounded Stainless Trowel ($48). Trade accounts receive 25% off.
+
+## Technical & Educational Resources
+- History & Chemistry of Tadelakt (olive-oil calcium oleate saponification), GFRC (ZrO2 fibers, PCE, metakaolin), and Polymer Microcement: https://caltenproducts.com/learn
+- California Quartz Countertop Ban (Dec 2026 Cal/OSHA >=1% silica rule) Alternatives: https://caltenproducts.com/compare/california-quartz-countertop-ban-alternatives
+- Microcement vs. Tadelakt vs. Porcelain Tile Comparison & FAQs: https://caltenproducts.com/compare/microcement-vs-tadelakt-vs-tile
+- Bilingual (EN/ES) Jobsite Mixing Ratios, Open-Time Table & Substrate Matrix: https://caltenproducts.com/specs
+- Field Training Diagrams & QR Video Shot Scripts: https://caltenproducts.com/training
+- OSHA 29 CFR 1910.1200 16-Section Safety Data Sheets (SDS): https://caltenproducts.com/sds
+
+## Free Interactive Tools & Local Directories
+- Coverage, Cost & Contractor PDF Quote Calculator: https://caltenproducts.com/calculator
+- GFRC Mix Ratio & Mold Weight Calculator (Face Coat + AR Fiber Backer): https://caltenproducts.com/gfrc-calculator
+- Interactive Surface Compatibility Checker: https://caltenproducts.com/surface-checker
+- Local Masonry & Stucco Supply House Finder (250 U.S. Metros): https://caltenproducts.com/supply-finder
+- Local Sourcing Guides: White Portland Cement, 40-50 Grit Silica Sand, Type S Hydrated Lime, AR Glass Fiber (/where-to-buy/*)
+- Substrate Engineering Playbooks: Ceramic Tile, Travertine Shower, Laminate Countertops, Kerdi-Board, Greenboard Drywall, Concrete Slab (/over/*)
+- Troubleshooting & Competitor Alternatives: https://caltenproducts.com/guides/why-microcement-cracks-over-tile, /guides/fix-pinholes-in-gfrc-face-coat, /guides/2k-sealer-turning-white-in-shower, /guides/topciment-trinic-buddy-rhodes-alternatives
