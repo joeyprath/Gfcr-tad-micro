@@ -1,0 +1,40 @@
+================================================================================
+CALTEN PRODUCTS — CSI MASTERFORMAT 3-PART SPECIFICATION
+SECTION 09 67 23 — RESINOUS / POLYMER-MODIFIED MINERAL TOPPING FLOORING & WALLS
+[PRE-PRODUCTION DRAFT — caltenproducts.com]
+================================================================================
+
+PART 1 — GENERAL
+1.01 SUMMARY
+  A. Section Includes: Seamless 4-step polymer-modified mineral microcement
+     veneer system (1.8–2.2 mm nominal thickness) for interior wet rooms,
+     showers (over ANSI A118.10 membrane), vanity countertops, walls, and floors.
+
+1.02 REFERENCES
+  A. ANSI A118.10 — Load Bearing, Bonded, Waterproof Membranes for Thin-Set Tile.
+  B. ASTM C150 — Standard Specification for Portland Cement (Type I/II White).
+  C. ASTM C207 — Standard Specification for Hydrated Lime for Masonry (Type S).
+  D. ASTM C1666 — Alkali-Resistant Glass Fiber for Fiber-Reinforced Concrete (System 03).
+
+1.03 SUBMITTALS
+  A. Product Data: CALTEN TDS-01 System Technical Data Sheet & OSHA 16-Section SDS.
+  B. Verification Samples: 4x4 in factory-cured mineral plaque in specified
+     pigment code (CTN-01 Chalk / CTN-02 Aged Olive / CTN-03 Raw Clay / CTN-04 Basalt).
+
+PART 2 — PRODUCTS
+2.01 MANUFACTURER
+  A. Basis-of-Design: Calten Products (caltenproducts.com — U.S. Concentrate System).
+  B. System Components:
+     1. 01 / PRIME: CALTEN High-Bond Quartz Contact Primer (<5 g/L VOC).
+     2. 02 / BASE: CALTEN VAE Polymer Concentrate + 160 gsm ZrO2 AR Mesh
+        + Local ASTM C150 White Cement, Type S Lime & 40-50 Grit Washed Silica Sand.
+     3. 03 / FINISH: CALTEN VAE Polymer Concentrate + Iron-Oxide Mineral Pigment Pack
+        + Local Dry Base.
+     4. 04 / SEAL: CALTEN Waterborne 2K Matte Aliphatic Polyurethane (<8 GU @ 60 deg).
+
+PART 3 — EXECUTION
+3.01 EXAMINATION & WATERPROOFING
+  A. Wet areas MUST receive continuous ANSI A118.10 bonded waterproofing prior
+     to application of 01 / PRIME. Microcement is NOT primary waterproofing.
+  B. Structural substrates shall meet L/360 minimum deflection limit.
+================================================================================

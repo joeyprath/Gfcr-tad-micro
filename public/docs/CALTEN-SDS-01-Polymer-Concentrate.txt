@@ -1,0 +1,90 @@
+================================================================================
+SAFETY DATA SHEET (OSHA HazCom 2012 / 29 CFR 1910.1200 — 16-SECTION GHS FORMAT)
+DOCUMENT ID : CALTEN-SDS-01 (PRE-PRODUCTION TEMPLATE — VERIFY W/ LAB AUTHOR)
+PRODUCT     : CALTEN Dry Polymer Concentrate Pouches (Systems 01, 02 & 03 GFRC)
+REVISION    : 2026-12-28 (v1.0 Draft)
+================================================================================
+
+SECTION 1: IDENTIFICATION
+  Product Identifier : CALTEN System 01 / 02 / 03 Dry Polymer & Mineral Admixture Pouch
+  Recommended Use    : Polymer modifier & pigment concentrate blended on-site with
+                       locally sourced sand, Type S lime, and/or white Portland cement.
+  Supplier           : [Calten Products LLC] — caltenproducts.com
+  Address            : [Street Address, City, State, ZIP]
+  Information Email  : compliance@caltenproducts.com
+  24-Hr Emergency    : [Register CHEMTREC / INFOTRAC Phone Before Commercial Ship]
+
+SECTION 2: HAZARD(S) IDENTIFICATION
+  GHS Classification (As-Shipped Dry Concentrate Pouch):
+    - Combustible Dust (OSHA Defined Hazard): May form combustible dust
+      concentrations in air if dispersed in confined industrial hoppers.
+    - Eye Irritation (Category 2B): H320 — Causes eye irritation (mechanical dust).
+  CRITICAL MIXING HAZARD (When Blended With Buyer's Local Cement/Lime/Silica):
+    - Locally sourced Portland cement & silica sand carry GHS H314/H315 (skin burns),
+      H318 (serious eye damage), H317 (allergic skin reaction), H335 (respiratory
+      irritation), H350 (cancer via respirable crystalline silica), H372 (lung damage).
+  Signal Word        : WARNING (DANGER once combined with local cement/lime/silica)
+
+SECTION 3: COMPOSITION / INFORMATION ON INGREDIENTS
+  - Vinyl Acetate-Ethylene (VAE) Redispersible Polymer Powder : 55–85% (Trade Secret)
+  - Hydroxypropyl Methylcellulose (HPMC Cellulose Ether)      :  2–8%  (CAS 9004-65-3)
+  - Synthetic Iron / Chromium Oxide Earth Pigments            :  0–25% (CAS 1309-37-1 / 1308-38-9)
+  - Powder Defoamer / Polycarboxylate Ether (System 03)       :  1–15%
+  - Calcined Kaolin / Calcium Carbonate Filler (Sys 02/03)    :  0–25% (CAS 1317-65-3)
+
+SECTION 4: FIRST-AID MEASURES
+  - Inhalation : Move to fresh air. Seek medical attention if coughing persists.
+  - Skin       : Wash thoroughly with soap and cool water. If mixed with wet cement/lime,
+                 flush immediately for 15 minutes to prevent alkaline chemical burns.
+  - Eyes       : Rinse cautiously with water for at least 15 minutes; remove contact lenses.
+  - Ingestion  : Rinse mouth; drink 1–2 glasses of water. Do not induce vomiting.
+
+SECTION 5: FIRE-FIGHTING MEASURES
+  - Extinguishing Media : Water spray, dry chemical, CO2, or foam. Avoid high-pressure
+                          water streams that disperse fine organic polymer dust clouds.
+
+SECTION 6: ACCIDENTAL RELEASE MEASURES
+  - Vacuum spilled dry powder using a HEPA vacuum or sweep gently with damp sweeping
+    compound to avoid airborne dust. Prevent unmixed concentrate from entering storm drains.
+
+SECTION 7: HANDLING AND STORAGE
+  - Keep heat-sealed Mylar pouches closed in a cool, dry interior space (45°F–85°F).
+  - Avoid generating airborne dust clouds; ground industrial mixing vessels.
+
+SECTION 8: EXPOSURE CONTROLS / PERSONAL PROTECTION
+  - Respiratory : NIOSH-approved N95 or P100 particulate respirator during dry weighing,
+                  paddle mixing, and sanding cured coats.
+  - Hands       : 6-mil nitrile chemical-resistant gloves throughout mixing & troweling.
+  - Eyes        : ANSI Z87.1 dust-tight safety goggles or wrap-around safety glasses.
+
+SECTION 9: PHYSICAL AND CHEMICAL PROPERTIES
+  - Appearance : Free-flowing fine powder (Off-white, Olive, Clay, or Charcoal tone)
+  - Odor       : Faint neutral/polymeric
+  - pH         : 6.5–8.5 (as-shipped); pH 12.0–13.0 once mixed with Portland/lime
+  - Solubility : Redispersible in cool potable water
+
+SECTION 10: STABILITY AND REACTIVITY
+  - Stable under dry storage. Polymer powders coalesce irreversibly if exposed to moisture.
+
+SECTION 11: TOXICOLOGICAL INFORMATION
+  - Low acute oral/dermal toxicity as shipped. Repeated inhalation of crystalline silica
+    from locally added quartz sand causes silicosis and lung cancer (IARC Group 1).
+
+SECTION 12: ECOLOGICAL INFORMATION (Non-Mandatory)
+  - Avoid releasing large quantities of uncured alkaline mortar slurry into waterways.
+
+SECTION 13: DISPOSAL CONSIDERATIONS (Non-Mandatory)
+  - Allow leftover wet mortar to cure solid, then dispose as inert construction debris
+    per local, state, and federal regulations.
+
+SECTION 14: TRANSPORT INFORMATION (Non-Mandatory)
+  - DOT / UPS / FedEx Ground: NOT REGULATED as hazardous material (non-hazmat parcel).
+
+SECTION 15: REGULATORY INFORMATION (Non-Mandatory)
+  - TSCA: All polymer and mineral components listed or exempt.
+  - CA Prop 65: Warning applies when user blends with crystalline silica sand or Portland.
+
+SECTION 16: OTHER INFORMATION
+  - Prepared: December 28, 2026. Draft template for compliance planning; commission a
+    certified GHS SDS authoring service prior to commercial retail distribution.
+================================================================================

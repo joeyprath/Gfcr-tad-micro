@@ -1,0 +1,16 @@
+import type { NextConfig } from "next";
+
+const isStaticExport = process.env.STATIC_EXPORT === "1";
+
+const nextConfig: NextConfig = {
+  reactStrictMode: true,
+  poweredByHeader: false,
+  ...(isStaticExport
+    ? {
+        output: "export",
+        images: { unoptimized: true },
+      }
+    : {}),
+};
+
+export default nextConfig;

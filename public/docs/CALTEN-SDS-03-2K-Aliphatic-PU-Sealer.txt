@@ -1,0 +1,82 @@
+================================================================================
+SAFETY DATA SHEET (OSHA HazCom 2012 / 29 CFR 1910.1200 — 16-SECTION GHS FORMAT)
+DOCUMENT ID : CALTEN-SDS-03 (PRE-PRODUCTION TEMPLATE — ATTACH OEM SUPPLIER SDS)
+PRODUCT     : CALTEN 04 / SEAL — Waterborne 2K Matte Aliphatic Polyurethane (A+B)
+REVISION    : 2026-12-28 (v1.0 Draft)
+================================================================================
+
+SECTION 1: IDENTIFICATION
+  Product Identifier : CALTEN 04 / SEAL Waterborne 2K Matte Aliphatic PU (Part A & Part B)
+  Recommended Use    : Commercial two-component dead-matte topcoat for microcement,
+                       wet-room mineral finishes, and GFRC countertops.
+  Supplier           : [Calten Products LLC] — caltenproducts.com
+  Information Email  : compliance@caltenproducts.com
+  24-Hr Emergency    : [Register CHEMTREC / INFOTRAC Phone Before Commercial Ship]
+
+SECTION 2: HAZARD(S) IDENTIFICATION
+  Part A (Waterborne Polyurethane Dispersion): Mild eye irritation (H319).
+  Part B (Hydrophilic Aliphatic Polyisocyanate Hardener — HDI Homopolymer):
+    - Acute Toxicity, Inhalation (Category 4) : H332 — Harmful if inhaled (mist/vapor).
+    - Skin Sensitization (Category 1)         : H317 — May cause an allergic skin reaction.
+    - Respiratory Sensitization (Category 1)  : H334 — May cause allergy or asthma symptoms
+                                                or breathing difficulties if inhaled.
+    - Specific Target Organ Toxicity (Cat. 3) : H335 — May cause respiratory irritation.
+  Signal Word        : DANGER (Part B Hardener)
+  Application Rule   : ROLL-APPLY ONLY. Do NOT atomize or spray-apply without supplied-air
+                       respiratory protection.
+
+SECTION 3: COMPOSITION / INFORMATION ON INGREDIENTS
+  Part A: Waterborne Aliphatic Polycarbonate-Polyurethane Dispersion + Silica Matting Agent
+  Part B: Hexamethylene Diisocyanate (HDI) Homopolymer (CAS 28182-81-2) : 70–100%
+          Free HDI Monomer < 0.2%
+  Mixed VOC Content : < 50 g/L (SCAQMD Rule 1113 compliant waterborne 2K)
+
+SECTION 4: FIRST-AID MEASURES
+  - Inhalation : Move immediately to fresh air. If wheezing or asthma-like symptoms occur,
+                 seek immediate medical attention.
+  - Skin       : Remove contaminated clothing; wash thoroughly with soap and water.
+  - Eyes       : Rinse continuously with clean water for 15 minutes; consult physician.
+
+SECTION 5: FIRE-FIGHTING MEASURES
+  - Part A is non-flammable waterborne. Part B combustible at high temperatures; use CO2,
+    dry chemical, or foam. Firefighters wear SCBA (thermal decomposition releases NOx/HCN).
+
+SECTION 6: ACCIDENTAL RELEASE MEASURES
+  - Wear nitrile gloves and goggles. Absorb Part B spill with inert absorbent; neutralize
+    trace isocyanate residue with water/detergent solution in an open container (releases CO2).
+
+SECTION 7: HANDLING AND STORAGE
+  - Keep Part A from freezing (45°F–85°F). Keep Part B tightly sealed from ambient humidity
+    (reacts with moisture to generate CO2 pressure). Never seal mixed A+B in closed bottles.
+
+SECTION 8: EXPOSURE CONTROLS / PERSONAL PROTECTION
+  - Hands       : 6-mil nitrile chemical-resistant gloves (mandatory for Part B).
+  - Eyes        : ANSI Z87.1 chemical splash goggles.
+  - Respiratory : Maintain active cross-ventilation (open window + exhaust fan). Wear
+                  NIOSH organic-vapor (OV) respirator in confined unventilated bathrooms.
+
+SECTION 9: PHYSICAL AND CHEMICAL PROPERTIES
+  - Part A : Milky white liquid, faint odor, pH 7.5–8.5
+  - Part B : Clear pale liquid, mild ester/isocyanate odor
+  - Mixed Pot Life : 90 minutes @ 70°F (discard after pot life expires)
+
+SECTION 10: STABILITY AND REACTIVITY
+  - Part B reacts exothermically with water, alcohols, and amines, releasing CO2 gas.
+
+SECTION 11: TOXICOLOGICAL INFORMATION
+  - Individuals with prior isocyanate sensitization or asthma should avoid handling Part B.
+    Fully cured film (>72 hrs) is inert and food-contact-incidental safe.
+
+SECTION 12–13: ECOLOGICAL & DISPOSAL (Non-Mandatory)
+  - Allow mixed unused A+B to harden in an open plastic pail before solid waste disposal.
+
+SECTION 14: TRANSPORT INFORMATION (Non-Mandatory)
+  - Verify exact DOT Limited Quantity / Non-Hazmat classification with your OEM toll blender.
+
+SECTION 15: REGULATORY INFORMATION (Non-Mandatory)
+  - VOC < 50 g/L; SCAQMD & CARB compliant architectural coating.
+
+SECTION 16: OTHER INFORMATION
+  - Prepared: December 28, 2026. Attach your OEM sealer manufacturer's signed 16-section
+    Part A and Part B SDS documents prior to retail shipment.
+================================================================================

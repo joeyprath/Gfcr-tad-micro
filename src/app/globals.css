@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@theme {
+  --color-plaster: #F3EFE8;
+  --color-surface: #E9E3D8;
+  --color-surface-deep: #DDD5C7;
+  --color-ink: #1E1D1B;
+  --color-muted: #6B655C;
+  --color-olive: #5A614D;
+  --color-olive-dark: #474D3C;
+  --color-hairline: #D9D1C4;
+
+  --font-sans: "Hanken Grotesk Variable", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-serif: "Newsreader Variable", "Iowan Old Style", Georgia, serif;
+  /* Legacy mono utility now maps to the sans so technical pages stay quiet */
+  --font-mono: "Hanken Grotesk Variable", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #F3EFE8;
+    color: #1E1D1B;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: "ss01", "tnum" 0;
+  }
+
+  body {
+    background-color: #F3EFE8;
+    color: #1E1D1B;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #5A614D;
+    color: #F3EFE8;
+  }
+
+  :focus-visible {
+    outline: 1.5px solid #5A614D;
+    outline-offset: 3px;
+  }
+}
+
+/*
+ * Editorial headline system (unlayered so it wins over legacy utility classes
+ * on deep technical pages): all h1/h2 render in the serif at a light weight.
+ */
+h1,
+h2 {
+  font-family: var(--font-serif);
+  font-weight: 380 !important;
+  letter-spacing: -0.015em !important;
+  font-optical-sizing: auto;
+}
+
+h1 {
+  line-height: 1.04;
+}
+
+/* Small uppercase labels: quiet, tracked sans instead of monospace */
+.font-mono {
+  font-family: var(--font-sans);
+  font-feature-settings: "tnum" 1;
+  letter-spacing: 0.06em;
+}
+
+.serif {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #6B655C;
+}
+
+.link-underline {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 100% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  padding-bottom: 2px;
+  transition: background-size 0.3s ease;
+}
+.link-underline:hover {
+  background-size: 0% 1px;
+  background-position: 100% 100%;
+}
+
+.mineral-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+}
+
+.tile-grout-grid {
+  background-size: 48px 48px;
+  background-image:
+    linear-gradient(to right, #C9C1B4 1.5px, transparent 1.5px),
+    linear-gradient(to bottom, #C9C1B4 1.5px, transparent 1.5px);
+}
+
+.tabular-specs {
+  font-variant-numeric: tabular-nums;
+}
+
+.print-only {
+  display: none;
+}
+
+@media print {
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: #1E1D1B !important;
+  }
+
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body[data-print-target="quote"] main > section:not(#calculator) {
+    display: none !important;
+  }
+
+  body[data-print-target="quote"] #calculator {
+    padding: 0 !important;
+    border: none !important;
+    background: #FFFFFF !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-sheet {
+    border: 1px solid #1E1D1B !important;
+    background: #FFFFFF !important;
+    padding: 24px !important;
+    width: 100% !important;
+  }
+}

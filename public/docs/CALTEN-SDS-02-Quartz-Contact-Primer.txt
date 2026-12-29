@@ -1,0 +1,72 @@
+================================================================================
+SAFETY DATA SHEET (OSHA HazCom 2012 / 29 CFR 1910.1200 — 16-SECTION GHS FORMAT)
+DOCUMENT ID : CALTEN-SDS-02 (PRE-PRODUCTION TEMPLATE — ATTACH OEM SUPPLIER SDS)
+PRODUCT     : CALTEN 01 / PRIME — High-Bond Quartz Contact Primer
+REVISION    : 2026-12-28 (v1.0 Draft)
+================================================================================
+
+SECTION 1: IDENTIFICATION
+  Product Identifier : CALTEN 01 / PRIME High-Bond Quartz Contact Primer
+  Recommended Use    : Silica-loaded acrylic bonding dispersion for ceramic tile,
+                       ANSI A118.10 membranes, cement board, concrete, and laminate.
+  Supplier           : [Calten Products LLC] — caltenproducts.com
+  Information Email  : compliance@caltenproducts.com
+  24-Hr Emergency    : [Register CHEMTREC / INFOTRAC Phone Before Commercial Ship]
+
+SECTION 2: HAZARD(S) IDENTIFICATION
+  GHS Classification :
+    - Skin Irritation (Category 2): H315 — Causes mild skin irritation on prolonged contact.
+    - Eye Irritation (Category 2A): H319 — Causes serious eye irritation.
+  Signal Word        : WARNING
+  Note on Silica     : Crystalline quartz grit is encapsulated in liquid waterborne
+                       dispersion (non-respirable while wet); wear N95/P100 if dry-sanding.
+
+SECTION 3: COMPOSITION / INFORMATION ON INGREDIENTS
+  - Waterborne Styrene-Acrylic Co-Polymer Dispersion : 45–65%
+  - Washed Graded Crystalline Quartz Aggregate       : 20–35% (CAS 14808-60-7, wet-bound)
+  - Water & Non-Ionic Dispersants                    : 15–25% (CAS 7732-18-5)
+  - VOC Content                                      : < 5 g/L (SCAQMD Rule 1113 compliant)
+
+SECTION 4: FIRST-AID MEASURES
+  - Eyes : Flush immediately with clean water for 15 minutes; seek medical advice if irritation persists.
+  - Skin : Wash with warm soap and water before dispersion dries.
+  - Inhalation : Move to fresh air.
+
+SECTION 5: FIRE-FIGHTING MEASURES
+  - Non-flammable waterborne liquid. Dried polymer film may burn if exposed to direct flame.
+
+SECTION 6: ACCIDENTAL RELEASE MEASURES
+  - Absorb liquid spill with inert clay or sand; wash tools immediately with warm water.
+
+SECTION 7: HANDLING AND STORAGE
+  - PROTECT FROM FREEZING. Store tightly sealed between 45°F and 90°F. Stir gently before use.
+
+SECTION 8: EXPOSURE CONTROLS / PERSONAL PROTECTION
+  - Hands : Nitrile gloves.
+  - Eyes  : ANSI Z87.1 safety glasses.
+  - Ventilation : General room cross-ventilation.
+
+SECTION 9: PHYSICAL AND CHEMICAL PROPERTIES
+  - Appearance : Gritty off-white/translucent viscous liquid
+  - pH         : 8.0 – 9.2
+  - Flash Point: None (waterborne)
+
+SECTION 10: STABILITY AND REACTIVITY
+  - Stable. Coagulates irreversibly if frozen (<32°F) or mixed with strong acids.
+
+SECTION 11: TOXICOLOGICAL INFORMATION
+  - Low acute toxicity. Avoid eye splashes.
+
+SECTION 12–13: ECOLOGICAL & DISPOSAL (Non-Mandatory)
+  - Do not pour liquid primer down sanitary or storm drains. Solidify with kitty litter/sand
+    and dispose per local regulations.
+
+SECTION 14: TRANSPORT INFORMATION (Non-Mandatory)
+  - DOT / UPS Ground: NOT REGULATED (Non-Hazmat Waterborne Dispersion). Keep from freezing.
+
+SECTION 15: REGULATORY INFORMATION (Non-Mandatory)
+  - VOC < 5 g/L; compliant with California SCAQMD, CARB, and OTC Phase II limits.
+
+SECTION 16: OTHER INFORMATION
+  - Prepared: December 28, 2026. Replace with certified private-label OEM SDS before ship.
+================================================================================
